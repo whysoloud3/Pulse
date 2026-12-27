@@ -1,0 +1,26 @@
+# Rust build output
+/target/
+**/*.rs.bk
+*.pdb
+
+# Locally compiled release files
+*.exe
+*.msi
+/dist/
+
+# IDE and OS files
+/.vscode/
+/.idea/
+*.user
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/settings.json
+*.log
